@@ -22,9 +22,9 @@ AuraGlow Core 是一款兼具趣味与实用的氛围小夜灯。它采用一条
 
 支持Type-C接口充电，在最高亮度下可持续使用约3小时。
 
-
+![实物图](2.3D_mode/images/1.png)
 ![渲染图](2.3D_mode/images/0.png)
-![实物图](2.3D_mode/images/1.png)  待替换
+
 
 
 ## 成本 
@@ -53,3 +53,4 @@ Ps：注全文件编码格式UTF8
 
  
   
+
